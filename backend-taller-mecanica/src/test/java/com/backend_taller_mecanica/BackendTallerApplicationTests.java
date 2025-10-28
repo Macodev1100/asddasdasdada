@@ -1,10 +1,10 @@
-package backend_taller_mecanico;
+package com.backend_taller_mecanica;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class BackendTallerMecanicoApplicationTests {
+class BackendTallerApplicationTests {
 
 	@Test
 	void contextLoads() {
