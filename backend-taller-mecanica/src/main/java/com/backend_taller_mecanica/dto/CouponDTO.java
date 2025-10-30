@@ -1,0 +1,26 @@
+package com.backend_taller_mecanica.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class CouponDTO {
+    private Integer idCoupon;
+
+    @NotBlank
+    private String code;
+
+    @NotNull
+    private BigDecimal discount;
+
+    @NotNull
+    private LocalDate expirationDate;
+}
