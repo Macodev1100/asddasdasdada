@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IServiceService {
+
+import com.backend_taller_mecanica.model.Service;
+
+public interface IServiceService extends IGenericService<Service, Integer> {
 }

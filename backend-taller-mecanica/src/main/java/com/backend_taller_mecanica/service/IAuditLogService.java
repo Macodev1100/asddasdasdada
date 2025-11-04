@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IAuditLogService {
+
+import com.backend_taller_mecanica.model.AuditLog;
+
+public interface IAuditLogService extends IGenericService<AuditLog, Integer> {
 }

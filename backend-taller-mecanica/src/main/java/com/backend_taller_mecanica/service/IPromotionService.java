@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface IPromotionService {
+import com.backend_taller_mecanica.model.Promotion;
+
+public interface IPromotionService extends IGenericService<Promotion, Integer> {
 }

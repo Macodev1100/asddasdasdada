@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface IAppointmentService {
+import com.backend_taller_mecanica.model.Appointment;
+
+public interface IAppointmentService extends IGenericService<Appointment, Integer> {
 }

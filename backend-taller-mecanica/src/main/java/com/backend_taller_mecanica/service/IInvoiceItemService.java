@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IInvoiceItemService {
+
+import com.backend_taller_mecanica.model.InvoiceItem;
+
+public interface IInvoiceItemService extends IGenericService<InvoiceItem, Integer> {
 }

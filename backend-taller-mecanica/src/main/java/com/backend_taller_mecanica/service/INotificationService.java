@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface INotificationService {
+import com.backend_taller_mecanica.model.Notification;
+
+public interface INotificationService extends IGenericService<Notification, Integer> {
 }

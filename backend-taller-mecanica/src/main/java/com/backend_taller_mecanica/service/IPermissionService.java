@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IPermissionService {
+
+import com.backend_taller_mecanica.model.Permission;
+
+public interface IPermissionService extends IGenericService<Permission, Integer> {
 }

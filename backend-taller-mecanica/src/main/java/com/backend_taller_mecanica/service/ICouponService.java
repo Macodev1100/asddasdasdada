@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface ICouponService {
+import com.backend_taller_mecanica.model.Coupon;
+
+public interface ICouponService extends IGenericService<Coupon, Integer> {
 }

@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IUserService {
+import com.backend_taller_mecanica.model.User;
+
+public interface IUserService extends IGenericService<User, Integer> {
 }
+

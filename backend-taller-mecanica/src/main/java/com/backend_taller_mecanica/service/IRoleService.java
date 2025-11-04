@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IRoleService {
+import com.backend_taller_mecanica.model.Role;
+
+public interface IRoleService extends IGenericService<Role, Integer> {
 }
+

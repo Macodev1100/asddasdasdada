@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface IErrorLogService {
+import com.backend_taller_mecanica.model.ErrorLog;
+
+public interface IErrorLogService extends IGenericService<ErrorLog, Integer> {
 }

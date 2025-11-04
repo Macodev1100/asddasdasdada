@@ -1,4 +1,8 @@
 package com.backend_taller_mecanica.service;
 
-public interface IUserRoleService {
+
+import com.backend_taller_mecanica.model.UserRole;
+
+public interface IUserRoleService extends IGenericService<UserRole, Integer> {
 }
+

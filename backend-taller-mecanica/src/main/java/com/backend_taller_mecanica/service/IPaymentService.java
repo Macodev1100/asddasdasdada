@@ -1,4 +1,7 @@
 package com.backend_taller_mecanica.service;
 
-public interface IPaymentService {
+
+import com.backend_taller_mecanica.model.Payment;
+
+public interface IPaymentService extends IGenericService<Payment, Integer> {
 }

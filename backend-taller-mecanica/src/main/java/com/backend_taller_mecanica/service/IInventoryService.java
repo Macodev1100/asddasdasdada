@@ -1,4 +1,6 @@
 package com.backend_taller_mecanica.service;
 
-public interface IInventoryService {
+import com.backend_taller_mecanica.model.Inventory;
+
+public interface IInventoryService extends IGenericService<Inventory, Integer> {
 }
