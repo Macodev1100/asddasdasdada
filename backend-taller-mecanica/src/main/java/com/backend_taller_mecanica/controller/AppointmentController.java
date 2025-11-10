@@ -9,8 +9,9 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/appointments")
+@RequestMapping("/api/appointments")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class AppointmentController {
 
     private final IAppointmentService service;
